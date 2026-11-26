@@ -1,0 +1,3 @@
+# Local Worker preview only. Copy this file to .dev.vars (never commit real values).
+APP_ORIGIN="http://127.0.0.1:3190"
+PASSWORD_PEPPER="local-preview-test-pepper-not-for-production-1234"
