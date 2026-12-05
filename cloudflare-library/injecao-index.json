@@ -1,0 +1,414 @@
+[
+  {
+    "id": 1,
+    "title": "P0171 Mistura pobre",
+    "system": "MISTURA",
+    "codes": [
+      "P0171"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "P0172 Mistura rica",
+    "system": "MISTURA",
+    "codes": [
+      "P0172"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "P2187 · P2188 Pobre ou rica só na marcha lenta",
+    "system": "MISTURA",
+    "codes": [
+      "P2187",
+      "P2188"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "P2177 · P2178 Pobre ou rica fora da lenta",
+    "system": "MISTURA",
+    "codes": [
+      "P2177",
+      "P2178"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "P0300 Falha aleatória em vários cilindros",
+    "system": "COMBUSTÃO E SINCRONISMO",
+    "codes": [
+      "P0300"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "P0301 a P0304 Falha num cilindro",
+    "system": "COMBUSTÃO E SINCRONISMO",
+    "codes": [
+      "P0301",
+      "P0302",
+      "P0303",
+      "P0304"
+    ]
+  },
+  {
+    "id": 7,
+    "title": "P0351 a P0354 Circuito da bobina",
+    "system": "COMBUSTÃO E SINCRONISMO",
+    "codes": [
+      "P0351",
+      "P0352",
+      "P0353",
+      "P0354"
+    ]
+  },
+  {
+    "id": 8,
+    "title": "P0325 Sensor de detonação",
+    "system": "COMBUSTÃO E SINCRONISMO",
+    "codes": [
+      "P0325"
+    ]
+  },
+  {
+    "id": 9,
+    "title": "P0335 Sensor de rotação",
+    "system": "COMBUSTÃO E SINCRONISMO",
+    "codes": [
+      "P0335"
+    ]
+  },
+  {
+    "id": 10,
+    "title": "P0340 Sensor de fase",
+    "system": "COMBUSTÃO E SINCRONISMO",
+    "codes": [
+      "P0340"
+    ]
+  },
+  {
+    "id": 11,
+    "title": "P0016 Rotação e fase não batem",
+    "system": "COMBUSTÃO E SINCRONISMO",
+    "codes": [
+      "P0016"
+    ]
+  },
+  {
+    "id": 12,
+    "title": "P0010 · P0011 Variador de fase",
+    "system": "COMBUSTÃO E SINCRONISMO",
+    "codes": [
+      "P0010",
+      "P0011"
+    ]
+  },
+  {
+    "id": 13,
+    "title": "P0106 Sensor de pressão (MAP) fora da faixa",
+    "system": "SENSORES DE AR E TEMPERATURA",
+    "codes": [
+      "P0106"
+    ]
+  },
+  {
+    "id": 14,
+    "title": "P0107 · P0108 Circuito do MAP",
+    "system": "SENSORES DE AR E TEMPERATURA",
+    "codes": [
+      "P0107",
+      "P0108"
+    ]
+  },
+  {
+    "id": 15,
+    "title": "P0101 Medidor de massa de ar fora da faixa",
+    "system": "SENSORES DE AR E TEMPERATURA",
+    "codes": [
+      "P0101"
+    ]
+  },
+  {
+    "id": 16,
+    "title": "P0102 · P0103 Circuito do medidor de massa de ar",
+    "system": "SENSORES DE AR E TEMPERATURA",
+    "codes": [
+      "P0102",
+      "P0103"
+    ]
+  },
+  {
+    "id": 17,
+    "title": "P0112 · P0113 Temperatura do ar",
+    "system": "SENSORES DE AR E TEMPERATURA",
+    "codes": [
+      "P0112",
+      "P0113"
+    ]
+  },
+  {
+    "id": 18,
+    "title": "P0116 Temperatura do motor fora da faixa",
+    "system": "SENSORES DE AR E TEMPERATURA",
+    "codes": [
+      "P0116"
+    ]
+  },
+  {
+    "id": 19,
+    "title": "P0117 · P0118 Circuito da temperatura do motor",
+    "system": "SENSORES DE AR E TEMPERATURA",
+    "codes": [
+      "P0117",
+      "P0118"
+    ]
+  },
+  {
+    "id": 20,
+    "title": "P0125 · P0128 Motor demora a esquentar",
+    "system": "SENSORES DE AR E TEMPERATURA",
+    "codes": [
+      "P0125",
+      "P0126",
+      "P0127",
+      "P0128"
+    ]
+  },
+  {
+    "id": 21,
+    "title": "P0068 Pressão e borboleta não batem",
+    "system": "SENSORES DE AR E TEMPERATURA",
+    "codes": [
+      "P0068"
+    ]
+  },
+  {
+    "id": 22,
+    "title": "P0122 · P0123 Sensor da borboleta (TPS)",
+    "system": "BORBOLETA E MARCHA LENTA",
+    "codes": [
+      "P0122",
+      "P0123"
+    ]
+  },
+  {
+    "id": 23,
+    "title": "P2135 Os dois sinais da borboleta eletrônica não batem",
+    "system": "BORBOLETA E MARCHA LENTA",
+    "codes": [
+      "P2135"
+    ]
+  },
+  {
+    "id": 24,
+    "title": "P2138 Os dois sinais do pedal do acelerador não batem",
+    "system": "BORBOLETA E MARCHA LENTA",
+    "codes": [
+      "P2138"
+    ]
+  },
+  {
+    "id": 25,
+    "title": "P2101 Motor da borboleta",
+    "system": "BORBOLETA E MARCHA LENTA",
+    "codes": [
+      "P2101"
+    ]
+  },
+  {
+    "id": 26,
+    "title": "P2111 · P2112 Borboleta travada",
+    "system": "BORBOLETA E MARCHA LENTA",
+    "codes": [
+      "P2111",
+      "P2112"
+    ]
+  },
+  {
+    "id": 27,
+    "title": "P2119 Borboleta fora da posição de descanso",
+    "system": "BORBOLETA E MARCHA LENTA",
+    "codes": [
+      "P2119"
+    ]
+  },
+  {
+    "id": 28,
+    "title": "P0505 a P0507 Marcha lenta alta ou baixa",
+    "system": "BORBOLETA E MARCHA LENTA",
+    "codes": [
+      "P0505",
+      "P0506",
+      "P0507"
+    ]
+  },
+  {
+    "id": 29,
+    "title": "P0131 · P0132 Sonda dianteira com tensão baixa ou alta",
+    "system": "SONDA E CATALISADOR",
+    "codes": [
+      "P0131",
+      "P0132"
+    ]
+  },
+  {
+    "id": 30,
+    "title": "P0133 Sonda dianteira lenta",
+    "system": "SONDA E CATALISADOR",
+    "codes": [
+      "P0133"
+    ]
+  },
+  {
+    "id": 31,
+    "title": "P0134 Sonda dianteira sem sinal",
+    "system": "SONDA E CATALISADOR",
+    "codes": [
+      "P0134"
+    ]
+  },
+  {
+    "id": 32,
+    "title": "P0135 Aquecimento da sonda dianteira",
+    "system": "SONDA E CATALISADOR",
+    "codes": [
+      "P0135"
+    ]
+  },
+  {
+    "id": 33,
+    "title": "P0137 · P0138 Sonda traseira com tensão baixa ou alta",
+    "system": "SONDA E CATALISADOR",
+    "codes": [
+      "P0137",
+      "P0138"
+    ]
+  },
+  {
+    "id": 34,
+    "title": "P0140 Sonda traseira sem sinal",
+    "system": "SONDA E CATALISADOR",
+    "codes": [
+      "P0140"
+    ]
+  },
+  {
+    "id": 35,
+    "title": "P0141 Aquecimento da sonda traseira",
+    "system": "SONDA E CATALISADOR",
+    "codes": [
+      "P0141"
+    ]
+  },
+  {
+    "id": 36,
+    "title": "P0420 Catalisador",
+    "system": "SONDA E CATALISADOR",
+    "codes": [
+      "P0420"
+    ]
+  },
+  {
+    "id": 37,
+    "title": "P2195 · P2196 Sonda travada no pobre ou no rico",
+    "system": "SONDA E CATALISADOR",
+    "codes": [
+      "P2195",
+      "P2196"
+    ]
+  },
+  {
+    "id": 38,
+    "title": "P0201 a P0204 Circuito do bico",
+    "system": "COMBUSTÍVEL, CANISTER E TURBO",
+    "codes": [
+      "P0201",
+      "P0202",
+      "P0203",
+      "P0204"
+    ]
+  },
+  {
+    "id": 39,
+    "title": "P0627 Circuito da bomba de combustível",
+    "system": "COMBUSTÍVEL, CANISTER E TURBO",
+    "codes": [
+      "P0627"
+    ]
+  },
+  {
+    "id": 40,
+    "title": "P0443 Válvula do canister",
+    "system": "COMBUSTÍVEL, CANISTER E TURBO",
+    "codes": [
+      "P0443"
+    ]
+  },
+  {
+    "id": 41,
+    "title": "P0299 Turbo com pressão baixa",
+    "system": "COMBUSTÍVEL, CANISTER E TURBO",
+    "codes": [
+      "P0299"
+    ]
+  },
+  {
+    "id": 42,
+    "title": "P0480 Ventoinha",
+    "system": "ELÉTRICA E COMUNICAÇÃO",
+    "codes": [
+      "P0480"
+    ]
+  },
+  {
+    "id": 43,
+    "title": "P0500 Sensor de velocidade",
+    "system": "ELÉTRICA E COMUNICAÇÃO",
+    "codes": [
+      "P0500"
+    ]
+  },
+  {
+    "id": 44,
+    "title": "P0562 · P0563 Tensão da bateria",
+    "system": "ELÉTRICA E COMUNICAÇÃO",
+    "codes": [
+      "P0562",
+      "P0563"
+    ]
+  },
+  {
+    "id": 45,
+    "title": "P0650 Luz de injeção do painel",
+    "system": "ELÉTRICA E COMUNICAÇÃO",
+    "codes": [
+      "P0650"
+    ]
+  },
+  {
+    "id": 46,
+    "title": "U0100 A central não responde",
+    "system": "ELÉTRICA E COMUNICAÇÃO",
+    "codes": [
+      "U0100"
+    ]
+  },
+  {
+    "id": 47,
+    "title": "P0601 · P0606 Erro interno da central",
+    "system": "ELÉTRICA E COMUNICAÇÃO",
+    "codes": [
+      "P0601",
+      "P0606"
+    ]
+  },
+  {
+    "id": 48,
+    "title": "P0700 O defeito está no câmbio",
+    "system": "ELÉTRICA E COMUNICAÇÃO",
+    "codes": [
+      "P0700"
+    ]
+  }
+]
