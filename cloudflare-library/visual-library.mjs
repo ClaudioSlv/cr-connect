@@ -28,7 +28,8 @@ export function createVisualLibrary(app, guides) {
       await gate.body?.cancel();
       const headers=new Headers({'Cache-Control':'private, no-store','X-Content-Type-Options':'nosniff'});
       // Forward cookie refreshes performed by the existing session middleware.
-      for(const value of gate.headers.getSetCookie())headers.append('Set-Cookie',value);
+      const refreshed=gate.headers.getSetCookie?.() ?? gate.headers.getAll?.('Set-Cookie') ?? [];
+      for(const value of refreshed)headers.append('Set-Cookie',value);
       if(path===BASE){headers.set('Content-Type','text/html; charset=utf-8');return new Response(request.method==='HEAD'?null:indexHtml(guides),{headers});}
       const image=path.match(/\/imagem\/(\d{1,2})\.webp$/), page=path.match(new RegExp('^'+BASE+'/(\\d{1,2})$'));
       const id=Number(image?.[1]??page?.[1]);const guide=guides.find(g=>g.id===id);
